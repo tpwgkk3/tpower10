@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Block login and signup utility pages from indexing
+Disallow: /login
+Disallow: /login.html
+Disallow: /signup
+Disallow: /signup.html
+
+# Sitemap location
+Sitemap: https://tpower10.net/sitemap.xml
